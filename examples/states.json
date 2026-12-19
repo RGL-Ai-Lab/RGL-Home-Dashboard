@@ -1,0 +1,31 @@
+[
+  {
+    "entity_id": "light.desk",
+    "state": "on",
+    "attributes": {
+      "friendly_name": "Desk light"
+    }
+  },
+  {
+    "entity_id": "light.hall",
+    "state": "off",
+    "attributes": {
+      "friendly_name": "Hall light"
+    }
+  },
+  {
+    "entity_id": "sensor.room",
+    "state": "22",
+    "attributes": {
+      "friendly_name": "Room temperature",
+      "unit_of_measurement": "°C"
+    }
+  },
+  {
+    "entity_id": "switch.demo",
+    "state": "unavailable",
+    "attributes": {
+      "friendly_name": "Example switch"
+    }
+  }
+]
